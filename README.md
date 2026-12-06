@@ -22,9 +22,9 @@
 |---|---|
 | macOS · Apple Silicon | `.dmg` / `.zip` |
 | Windows · x64 | `.exe` |
-| Linux | Build from source on request |
+| Linux | Build on request |
 
-Installers and update metadata are published on the [latest release](https://github.com/developbat/ai-budy-releases/releases/latest) page.
+Installers and update metadata are published on the [latest release](https://github.com/developbat/ai-budy-releases/releases/latest) page. Linux users can [request a build](https://github.com/developbat/ai-budy-releases/issues/new?title=Linux%20build%20request).
 
 The installed app checks this release channel automatically. Updates are downloaded from the latest published release.
 
@@ -36,7 +36,7 @@ The installed app checks this release channel automatically. Updates are downloa
 - Chat Studio with web research, project conversations, document creation and preview.
 - Data Studio, Notes, Todo, Reminders, Image Studio and Video Studio.
 - Local-first storage, local backups, permission categories and offline Ollama support.
-- macOS, Windows and a source path for Linux.
+- macOS, Windows and Linux builds on request.
 
 ## Requirements
 
