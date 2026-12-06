@@ -1,0 +1,41 @@
+AI Budy — Proprietary Software License
+
+Copyright (c) 2026 Mehmet Cihat Kidiman. All rights reserved.
+
+This software, including its source code, object code, installers, documentation,
+designs, prompts, skills and associated materials (the "Software"), is proprietary
+and is protected by copyright law.
+
+1. License grant
+   A valid commercial license grants the licensee a non-exclusive, non-transferable
+   right to install and use the Software for the licensed scope. No other rights are
+   granted.
+
+2. Restrictions
+   Without prior written permission from the copyright holder, you may not:
+   - copy, modify, adapt, translate or create derivative works of the Software;
+   - distribute, publish, sublicense, rent, lease or sell the Software;
+   - reverse engineer, decompile or disassemble the Software except where applicable
+     law expressly permits it;
+   - remove or alter copyright, license or attribution notices;
+   - use the Software to provide a competing hosted or commercial service.
+
+3. Evaluation
+   An unlicensed download may be used only for personal evaluation. Continued or
+   commercial use requires a purchased license.
+
+4. Updates
+   Updates are provided through the official release channel and remain subject to
+   this license.
+
+5. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+   FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE
+   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE.
+
+6. Historical versions
+   Versions through 0.3.0-rc.16 were released under the MIT license. This license
+   applies to subsequent versions.
+
+For commercial licensing: ai-budy.com
